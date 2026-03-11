@@ -1,0 +1,3 @@
+documents:
+  - path: excalidraw-schema.md
+    always_load: true

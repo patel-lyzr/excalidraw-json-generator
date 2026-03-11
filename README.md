@@ -5,7 +5,7 @@ Transforms visual ideas, wireframe concepts, and diagram descriptions into prope
 ## Run
 
 ```bash
-npx @open-gitagent/gitagent run -r https://github.com/<username>/excalidraw-json-generator
+npx @open-gitagent/gitagent run -r https://github.com/patel-lyzr/excalidraw-json-generator
 ```
 
 ## What It Can Do
